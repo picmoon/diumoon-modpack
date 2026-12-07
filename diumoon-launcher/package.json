@@ -1,0 +1,42 @@
+{
+  "name": "diumoon-launcher",
+  "version": "1.0.0",
+  "description": "Launcher Diumoon",
+  "main": "main.js",
+  "author": "Diumoon",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "dependencies": {
+    "extract-zip": "^2.0.1",
+    "minecraft-launcher-core": "^3.17.0",
+    "msmc": "^5.0.0"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "fr.diumoon.launcher",
+    "productName": "Diumoon",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!dist/**",
+      "!README.md"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "artifactName": "Diumoon-Setup.exe"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; color: #efe9ff; height: 100vh; overflow: hidden; }
+.bg { position: fixed; inset: 0; z-index: -1;
+  background: radial-gradient(circle at 20% 15%, #3a1c7a 0%, transparent 45%),
+              radial-gradient(circle at 85% 90%, #5a2aa8 0%, transparent 40%), #120a24; }
+.card { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.logo { width: 110px; height: 110px; filter: drop-shadow(0 0 18px #8a5cff); }
+h1 { font-size: 40px; letter-spacing: 10px; font-weight: 800; }
+.sub { color: #b9a6ee; margin-top: -6px; letter-spacing: 3px; font-size: 13px; text-transform: uppercase; }
+.status-line { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #cdbff5; margin: 6px 0; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #777; }
+.dot.on { background: #46e07a; box-shadow: 0 0 8px #46e07a; }
+.dot.off { background: #e05252; }
+.user { font-size: 14px; color: #cdbff5; }
+.hidden { display: none !important; }
+.main-btn { width: 320px; padding: 15px; font-size: 17px; font-weight: 700; color: #fff; cursor: pointer;
+  border: none; border-radius: 12px; background: linear-gradient(135deg, #7b4dff, #a05cff);
+  box-shadow: 0 6px 22px rgba(123, 77, 255, .45); transition: transform .12s, filter .12s; }
+.main-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.main-btn:disabled { opacity: .5; cursor: wait; transform: none; }
+.main-btn.play { font-size: 22px; letter-spacing: 4px; }
+.progress { width: 320px; height: 8px; border-radius: 6px; background: #2a1a52; overflow: hidden; margin-top: 8px; }
+.bar { height: 100%; width: 0%; background: linear-gradient(90deg, #7b4dff, #c09bff); transition: width .2s; }
+.status { font-size: 13px; color: #b9a6ee; min-height: 18px; max-width: 420px; text-align: center; }
+.options { display: flex; align-items: center; gap: 12px; font-size: 13px; color: #b9a6ee; margin-top: 10px; }
+input[type=range] { accent-color: #8a5cff; width: 120px; }
+.link { background: none; border: none; color: #a58bff; cursor: pointer; font-size: 13px; text-decoration: underline; }

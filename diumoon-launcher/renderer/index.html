@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+  <title>Diumoon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="card">
+    <img class="logo" src="../assets/logo.png" alt="">
+    <h1 id="title">DIUMOON</h1>
+    <p class="sub">Serveur Faction</p>
+
+    <div class="status-line">
+      <span id="dot" class="dot"></span>
+      <span id="serverInfo">Verification du serveur...</span>
+    </div>
+
+    <div id="userBox" class="user hidden">Connecte : <b id="username"></b>
+      <button id="switchBtn" class="link">changer de compte</button>
+    </div>
+
+    <button id="loginBtn" class="main-btn">Se connecter avec Microsoft</button>
+    <button id="playBtn" class="main-btn play hidden">JOUER</button>
+
+    <div class="progress"><div id="bar" class="bar"></div></div>
+    <p id="status" class="status">Pret.</p>
+
+    <div class="options">
+      <label>RAM : <b id="ramVal">4 Go</b></label>
+      <input id="ram" type="range" min="2" max="8" step="1" value="4">
+      <button id="folderBtn" class="link">ouvrir le dossier du jeu</button>
+    </div>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

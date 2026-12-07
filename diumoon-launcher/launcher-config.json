@@ -1,0 +1,17 @@
+{
+  "name": "Diumoon",
+  "gameFolder": ".diumoon",
+  "minecraftVersion": "1.20.1",
+  "forgeVersion": "47.4.20",
+  "javaMajor": 17,
+  "server": {
+    "host": "91.197.6.226",
+    "port": "28668"
+  },
+  "manifestUrl": "https://github.com/picmoon/diumoon-modpack",
+  "managedFolders": [
+    "mods"
+  ],
+  "defaultRam": 4,
+  "loader": "forge"
+}
